@@ -2,7 +2,7 @@
 
 An AI customer support agent running on **Amazon Bedrock AgentCore**, built with the **Strands Agents SDK**. It tracks orders, issues refunds, answers policy questions from a knowledge base, does loyalty math in a sandbox, browses live web pages, and remembers who you are the next time you show up.
 
-I built it as a project for the AWS Agentic Engineer nanodegree at Udacity. Then I spent a good chunk of it fighting the browser tool. That story is below, because it's the most useful part.
+I built it as a project while pursuing AWS Agentic Engineer nanodegree at Udacity. Then I spent a good chunk of it fighting the browser tool. That story is below, because it's the most useful part.
 
 Companion project: [a support bot that knows when to hand off](https://github.com/anizzme/bedrock-agentcore-chatbot), where I focused on routing, guardrails and evaluation.
 
